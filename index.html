@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Anirudh Kamisetty – Developer Portfolio</title>
+<meta name="claude:search" content="Developer portfolio of Anirudh Kamisetty, a B.Sc. Mathematics, Physics and Computer Science student from Hyderabad. Shows projects such as the SpendWise expense tracker, the LifeLine offline first-aid app and browser games. Dark navy theme with electric blue and purple accents.">
+<style>
+:root{--bg:#070b1c;--bg2:#0d1430;--card:#111a3d;--text:#e9edff;--muted:#97a3cf;--line:#ffffff1a;--blue:#4f8cff;--purple:#8a5cff;--green:#2ee59d;--amber:#ffb84f;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:light){:root:not([data-theme=dark]){--bg:#f3f6ff;--bg2:#e6ecff;--card:#ffffff;--text:#12193a;--muted:#5b6796;--line:#12193a1f}}
+:root[data-theme=light]{--bg:#f3f6ff;--bg2:#e6ecff;--card:#ffffff;--text:#12193a;--muted:#5b6796;--line:#12193a1f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+.glow{position:fixed;inset:0;z-index:-1;background:radial-gradient(600px 400px at 15% 5%,#4f8cff33,transparent),radial-gradient(500px 400px at 90% 20%,#8a5cff2e,transparent)}
+nav{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:14px 6%;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.logo{font-weight:800;font-size:1.15rem;background:linear-gradient(90deg,var(--blue),var(--purple));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav ul{display:flex;gap:20px;list-style:none;flex-wrap:wrap}
+nav a{color:var(--muted);text-decoration:none;font-size:.92rem;transition:.2s}nav a:hover{color:var(--text)}
+@media(max-width:640px){nav ul{gap:12px}nav a{font-size:.82rem}}
+section{max-width:1050px;margin:auto;padding:70px 6%}
+h2{font-size:1.9rem;margin-bottom:8px}
+h2 span{background:linear-gradient(90deg,var(--blue),var(--purple));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--muted);margin-bottom:28px}
+#home{min-height:88vh;display:flex;flex-direction:column;justify-content:center}
+.hi{color:var(--blue);font-weight:600;letter-spacing:.08em}
+h1{font-size:clamp(2.4rem,7vw,4.2rem);line-height:1.1;margin:8px 0}
+h1 span{background:linear-gradient(90deg,var(--blue),var(--purple));-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font-size:1.2rem;color:var(--muted);max-width:620px;margin-bottom:26px}
+.badge{display:inline-block;padding:7px 14px;border:1px solid var(--line);border-radius:30px;font-size:.85rem;color:var(--muted);margin-bottom:22px}
+.badge b{color:var(--green)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:12px 24px;border-radius:12px;font-weight:600;text-decoration:none;transition:.2s;border:1px solid var(--line);color:var(--text)}
+.btn.p{background:linear-gradient(135deg,var(--blue),var(--purple));color:#fff;border:none}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 26px #4f8cff33}
+.about{display:grid;grid-template-columns:1.5fr 1fr;gap:28px}
+@media(max-width:760px){.about{grid-template-columns:1fr}}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.box h3{margin-bottom:10px}.box p+p{margin-top:10px}.muted{color:var(--muted)}
+.row{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.row:last-child{border:none}.row span:last-child{color:var(--muted);text-align:right}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.skill{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;transition:.25s}
+.skill:hover{transform:translateY(-4px);border-color:var(--blue)}
+.skill b{display:block;margin-bottom:2px}.skill small{color:var(--muted)}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.proj{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:12px;transition:.25s;position:relative;overflow:hidden}
+.proj:before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,var(--blue),var(--purple))}
+.proj:hover{transform:translateY(-6px);box-shadow:0 18px 40px #4f8cff26}
+.ico{font-size:2.2rem}
+.proj h3{font-size:1.2rem}.proj p{color:var(--muted);font-size:.95rem;flex:1}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tags span{font-size:.75rem;padding:3px 10px;border-radius:20px;background:#4f8cff22;color:var(--blue)}
+.st{align-self:flex-start;font-size:.75rem;font-weight:700;padding:3px 10px;border-radius:20px}
+.st.done{background:#2ee59d22;color:var(--green)}.st.wip{background:#ffb84f22;color:var(--amber)}.st.learn{background:#8a5cff22;color:var(--purple)}
+.proj ul{margin-left:18px;color:var(--muted);font-size:.9rem}
+.proj a{color:var(--blue);font-weight:600;text-decoration:none;font-size:.92rem}.proj a:hover{text-decoration:underline}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.contact a{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;color:var(--text);text-decoration:none;transition:.25s;word-break:break-word}
+.contact a:hover{transform:translateY(-4px);border-color:var(--purple)}
+.contact small{display:block;color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:30px 6% 40px;border-top:1px solid var(--line)}
+.rv{opacity:0;transform:translateY(24px);transition:.7s}.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="glow"></div>
+<nav><span class="logo">Anirudh K.</span>
+<ul><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+
+<section id="home">
+  <p class="hi">HELLO, I’M</p>
+  <h1><span>Anirudh Kamisetty</span></h1>
+  <p class="role">B.Sc. (Mathematics, Physics, Computer Science) student from Hyderabad. I learn by building real projects with Python, C, JavaScript and Godot.</p>
+  <div class="badge">🚀 <b>Participating</b> in Hack with Hyderabad</div>
+  <div class="btns"><a class="btn p" href="#projects">View my projects</a><a class="btn" href="#contact">Get in touch</a></div>
+</section>
+
+<section id="about" class="rv">
+  <h2>About <span>me</span></h2><p class="sub">Student, beginner developer, hobby game builder.</p>
+  <div class="about">
+    <div class="box">
+      <p>I’m a B.Sc. MPCS student in Hyderabad. I enjoy turning ideas into working programs, from browser games to tools that solve everyday problems.</p>
+      <p>I’m still early in my programming journey. I work in Python and C, build browser projects in HTML, CSS and JavaScript, and I’m learning Godot 4 for 3D games. My interests include computational physics, AI and software development.</p>
+    </div>
+    <div class="box">
+      <h3>Quick facts</h3>
+      <div class="row"><span>Based in</span><span>Hyderabad, India</span></div>
+      <div class="row"><span>Studying</span><span>B.Sc. MPCS</span></div>
+      <div class="row"><span>Level</span><span>Beginner programmer</span></div>
+      <div class="row"><span>Coursework</span><span>Differential equations, physics</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="rv">
+  <h2>My <span>skills</span></h2><p class="sub">What I use, and where I honestly am with it.</p>
+  <div class="skills">
+    <div class="skill"><b>HTML, CSS, JavaScript</b><small>Build browser games and apps</small></div>
+    <div class="skill"><b>Python</b><small>Beginner, used for small projects</small></div>
+    <div class="skill"><b>C</b><small>Beginner, learning in college</small></div>
+    <div class="skill"><b>Godot 4 / GDScript</b><small>Beginner, learning 3D game development</small></div>
+    <div class="skill"><b>Mathematics &amp; Physics</b><small>Differential equations and physics coursework</small></div>
+    <div class="skill"><b>Git &amp; GitHub</b><small>Publishing my projects</small></div>
+  </div>
+</section>
+
+<section id="projects" class="rv">
+  <h2>My <span>projects</span></h2><p class="sub">Things I’ve built recently. Source code is on my GitHub.</p>
+  <div class="projects">
+    <article class="proj"><div class="ico">✚</div><span class="st done">Completed</span>
+      <h3>LifeLine – Offline First-Aid Assistant</h3>
+      <p>An emergency helper for India that works without internet. Tap-to-call emergency numbers, SOS message with live location, step-by-step first-aid guides and a CPR rhythm trainer.</p>
+      <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Geolocation</span></div>
+      <a href="https://github.com/andykthebest-cmyk" target="_blank" rel="noopener">View on GitHub →</a></article>
+
+    <article class="proj"><div class="ico">₹</div><span class="st done">Completed</span>
+      <h3>SpendWise – Expense Tracker</h3>
+      <p>Tracks income and expenses with a budget alert bar, savings goal, category chart, 6-month trend, search and CSV export. Data stays private in the browser.</p>
+      <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Canvas</span></div>
+      <a href="https://github.com/andykthebest-cmyk" target="_blank" rel="noopener">View on GitHub →</a></article>
+  </div>
+</section>
+
+<section id="contact" class="rv">
+  <h2>Let’s <span>connect</span></h2><p class="sub">Open to hackathons, internships and learning opportunities.</p>
+  <div class="contact">
+    <a href="mailto:andyk.thebest@gmail.com"><small>Email</small>andyk.thebest@gmail.com</a>
+    <a href="https://github.com/andykthebest-cmyk" target="_blank" rel="noopener"><small>GitHub</small>andykthebest-cmyk</a>
+    <a href="tel:+919059588841"><small>Phone</small>+91 90595 88841</a>
+  </div>
+</section>
+
+<footer>© <span id="y"></span> Anirudh Kamisetty · Built with HTML, CSS and JavaScript</footer>
+
+<script>
+document.getElementById('y').textContent = new Date().getFullYear();
+const els = document.querySelectorAll('.rv');
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), {threshold: .08});
+  els.forEach(el => io.observe(el));
+} else els.forEach(el => el.classList.add('on'));
+</script>
+</body>
+</html>
